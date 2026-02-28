@@ -1,41 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+   <!-- Basic Meta -->
 <meta charset="UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>City Hoardings & Outdoor Media | Nexora Media</title>
+ <!-- SEO Meta -->
+  <meta name="description" content="Nexora Media offers premium Event & Outdoor Branding solutions including hoardings, stall branding, exhibition setups, and large-scale promotional displays.">
+  <meta name="keywords" content="Event Branding, Outdoor Advertising, Hoardings, Exhibition Stall Design, Nexora Media">
+  <meta name="author" content="Nexora Media">
 
+<!-- Google Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css">
+
+<!-- Font Awesome -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
+<!-- Your main CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Preload (Performance Boost) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
 <style>
-  body {
-    font-family: 'Poppins', sans-serif;
-    margin: 0;
-    background: #f8fafc;
-  }
+  /* ================= RESET & BASE ================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f8fafc;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 25, 76, .2) rgba(0, 25, 76, .05);
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ================= HEADINGS ================= */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
 
 /* ================= SERVICE HERO ================= */
 .service-hero {
-  padding: 150px 20px 100px;
+  padding: 140px 20px 90px;
   text-align: center;
-  background: linear-gradient(135deg, #fdfbff, #f3e8ff, #ffe4e6);
+  background: linear-gradient(135deg, #fdfbff 0%, #f3e8ff 50%, #ffe4e6 100%);
 }
 
 .service-hero h1 {
-  font-size: 46px;
+  font-size: 52px;
   font-weight: 800;
+  letter-spacing: -0.5px;
   margin-bottom: 20px;
   color: #1e293b;
 }
 
 .service-hero p {
+  font-size: 19px;
+  line-height: 1.7;
   max-width: 750px;
   margin: auto;
-  font-size: 18px;
   color: #64748b;
 }
+
 /* ================= NUMBERS SHOWCASE ================= */
 .numbers-bar {
   display: flex;
@@ -51,22 +93,17 @@
   padding: 28px 38px;
   border-radius: 14px;
   background: #ffffff;
-
-  /* Normal Border */
   border: 2px solid #e2e8f0;
-
   text-align: center;
   transition: all 0.3s ease;
 }
 
-/* Hover Border Effect */
 .stat-item:hover {
   border-color: #6D28D9;
   box-shadow: 0 12px 30px rgba(109, 40, 217, 0.15);
   transform: translateY(-6px);
 }
 
-/* Number */
 .stat-item span {
   display: block;
   font-size: 34px;
@@ -80,7 +117,6 @@
   transform: scale(1.05);
 }
 
-/* Label */
 .stat-item label {
   font-size: 13px;
   color: #64748b;
@@ -88,9 +124,109 @@
   letter-spacing: 1.5px;
 }
 
-/* ================= MOBILE ================= */
-@media (max-width: 768px) {
+/* ================= SHOWCASE HEADER ================= */
+.showcase-scroll-section {
+  padding: 80px 20px 40px;
+  background: #ffffff;
+  text-align: center;
+}
 
+.showcase-header {
+  max-width: 900px;
+  margin: 0 auto 50px auto;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  font-size: 17px;
+  color: #64748b;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* ================= ROLLER SECTION ================= */
+.roller-section {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  overflow: hidden;
+  background: #f9fafb;
+}
+
+.roller-container {
+  cursor: grab;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  user-select: none;
+}
+
+.roller-track {
+  display: flex;
+  gap: 30px;
+  will-change: transform;
+}
+
+.roller-item {
+  width: 450px;
+  height: 300px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  transition: transform 0.4s ease;
+}
+
+.roller-item:hover {
+  transform: scale(1.03);
+}
+
+.roller-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+/* ================= ARROWS ================= */
+.roller-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 10;
+  transition: 0.3s ease;
+}
+
+.roller-btn:hover {
+  transform: translateY(-50%) scale(1.1);
+  background: #f3f4f6;
+}
+
+.roller-btn.left { left: 25px; }
+.roller-btn.right { right: 25px; }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .roller-item { width: 350px; height: 240px; }
+}
+
+@media (max-width: 768px) {
   .numbers-bar {
     flex-direction: column;
     align-items: center;
@@ -110,48 +246,100 @@
   .stat-item label {
     font-size: 12px;
   }
+
+  .service-hero {
+    padding: 110px 20px 70px;
+  }
+
+  .service-hero h1 {
+    font-size: 36px;
+  }
+
+  .service-hero p {
+    font-size: 16px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .section-subtitle {
+    font-size: 15px;
+  }
+
+  .roller-item { width: 260px; height: 180px; }
+  .roller-btn { width: 40px; height: 40px; font-size: 18px; }
+  .roller-btn.left { left: 10px; }
+  .roller-btn.right { right: 10px; }
 }
+
+@media (max-width: 480px) {
+  .roller-item { width: 220px; height: 160px; }
+}
+
 /* ================= WHAT WE OFFER ================= */
+
 .offer-section {
   padding: 100px 20px;
   max-width: 1200px;
   margin: auto;
-}
-
-.offer-section h2 {
   text-align: center;
-  font-size: 34px;
-  margin-bottom: 60px;
 }
 
+/* Title */
+.offer-section h2 {
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 20px;
+  color: #0f172a;
+  position: relative;
+  display: inline-block;
+}
+/* Purple Line Under Title */
+.offer-section h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 15px auto 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #6D28D9, #8B1246);
+}
+/* Subtitle */
+.offer-intro {
+  font-size: 18px;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto 70px;
+  line-height: 1.8;
+}
+
+/* Grid Layout */
 .offer-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 30px;
 }
 
-.offer-intro {
-  max-width: 750px;
-  margin: 0 auto 60px;
-  text-align: center;
-  color: #64748b;
-  font-size: 16px;
-}
-
+/* Card */
 .offer-card {
   background: #ffffff;
   padding: 45px 30px;
   border-radius: 20px;
-  box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
   text-align: center;
-  transition: .3s ease;
+  transition: all 0.3s ease;
 }
 
 .offer-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-10px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.08);
 }
 
+/* Icon */
 .offer-icon {
+  position: relative;
   width: 75px;
   height: 75px;
   margin: 0 auto 25px;
@@ -162,185 +350,250 @@
   justify-content: center;
   font-size: 24px;
   color: #6D28D9;
-  position: relative;
-  border: 1px solid rgba(0,0,0,0.06);
-  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
-  transition: all .3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
 }
 
+/* Solid Glow - Same Color Throughout */
 .offer-icon::before {
   content: "";
   position: absolute;
   inset: -4px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #6D28D9, #8B1246);
+  background: #6D28D9;   /* Same purple everywhere */
   z-index: -1;
-  opacity: .12;
-  transition: .3s ease;
+  opacity: 0.15;
+  transition: 0.3s ease;
 }
 
 .offer-card:hover .offer-icon {
-  transform: translateY(-4px);
-  box-shadow: 0 18px 40px rgba(109,40,217,0.18);
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(109, 40, 217, 0.18);
 }
 
+.offer-card:hover .offer-icon::before {
+  opacity: 0.25;  /* Same color, just stronger */
+}
+/* Card Title */
 .offer-card h3 {
-  margin-bottom: 15px;
   font-size: 20px;
+  margin-bottom: 15px;
+  color: #111827;
+  font-weight: 600;
 }
 
+/* Card Text */
 .offer-card p {
-  font-size: 14px;
+  font-size: 15px;
   color: #64748b;
-  line-height: 1.6;
+  line-height: 1.7;
 }
- /* ================= PROCESS SECTION ================= */
-  .process-section {
-    background: #f1f5f9;
-    padding: 100px 20px;
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .offer-section {
+    padding: 80px 20px;
   }
 
-  .process-inner {
-    max-width: 1000px;
-    margin: auto;
-    text-align: center;
-  }
-
-  .process-inner h2 {
+  .offer-section h2 {
     font-size: 32px;
-    margin-bottom: 50px;
-    color: #1e293b;
   }
 
-  .process-steps {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
+  .offer-intro {
+    font-size: 16px;
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .offer-section {
+    padding: 70px 18px;
   }
 
-  .step {
-    background: white;
-    padding: 20px 30px;
-    border-radius: 14px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-    font-weight: 600;
+  .offer-section h2 {
+    font-size: 26px;
+  }
+
+  .offer-intro {
     font-size: 15px;
-    color: #334155;
-    transition: 0.3s ease;
-    border-bottom: 3px solid transparent;
+    margin-bottom: 45px;
   }
-  
-  .step:hover {
-    transform: translateY(-5px);
-    border-bottom: 3px solid #6D28D9;
-    box-shadow: 0 15px 35px rgba(109,40,217,0.1);
+
+  .offer-card {
+    padding: 30px 22px;
   }
+
+  .offer-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .offer-section h2 {
+    font-size: 22px;
+  }
+
+  .offer-intro {
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  .offer-section h2::after {
+    width: 50px;
+    height: 3px;
+  }
+}
+/* ================= PROCESS SECTION ================= */
+.process-section {
+  background: #f1f5f9;
+  padding: 100px 20px;
+  font-family: 'Inter', sans-serif; /* Recommended for clean look */
+}
+
+.process-inner {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.process-inner h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #1e293b;
+  position: relative; 
+  display: inline-block; /* Essential for the underline to center */
+}
+
+/* THE UNDERLINE */
+.process-inner h2::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6D28D9, #8B1246);
+}
+
+.process-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.step {
+  background: white;
+  padding: 18px 28px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  font-weight: 600;
+  font-size: 15px;
+  color: #334155;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  display: flex;
+  align-items: center;
+  white-space: nowrap; /* Prevents text wrapping inside the bubble */
+}
+
+.step:hover {
+  transform: translateY(-5px);
+  border-bottom: 3px solid #6D28D9;
+  box-shadow: 0 15px 35px rgba(109,40,217,0.12);
+  color: #1e293b;
+}
 
 /* ================= MOBILE VIEW ================= */
 @media (max-width: 768px) {
   .process-section {
-    padding: 60px 15px; /* Reduced padding for smaller screens */
+    padding: 60px 15px;
   }
 
   .process-inner h2 {
-    font-size: 28px;
-    margin-bottom: 30px;
+    font-size: 26px;
+    margin-bottom: 35px;
+  }
+
+  .process-inner h2::after {
+    width: 50px;
+    height: 3px;
   }
 
   .process-steps {
-    flex-direction: column; /* Stack steps vertically */
+    flex-direction: column;
     align-items: center;
-    gap: 15px; /* Tighter gap for mobile flow */
+    gap: 12px;
   }
 
   .step {
-    width: 100%; /* Full width cards */
-    max-width: 450px; /* Prevents cards from getting too wide on tablets */
-    padding: 18px 25px; /* Slightly compact padding */
-    text-align: center;
+    width: 100%;
+    max-width: 320px; /* Clean look on mobile */
+    justify-content: center;
+    white-space: normal; /* Allows wrapping on very small screens */
   }
 }
-/* ================= FUTURE MEDIA ================= */
-.future-media {
-  margin-top: 60px;
-  padding: 60px;
-  background: #e5e7eb;
-  border-radius: 16px;
-  text-align: center;
-  color: #64748b;
-  font-weight: 600;
-}
+  /* ================= CONTACT SECTION ================= */
+  .contact-section {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 80px 40px;
+  }
 
-/* ================= CONTACT SECTION ================= */
-.contact-section {
-  max-width: 1100px;
-  margin: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-  padding: 60px 40px;
-}
+  .contact-box {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    padding: 60px 50px;
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+  }
 
-.contact-box {
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(15px);
-  padding: 60px 50px;
-  border-radius: 25px;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
-  transition: 0.3s ease;
-}
-
-.contact-box:hover {
+  .contact-box:hover {
     transform: translateY(-5px);
   }
 
-.contact-box h2 {
-  margin-bottom: 35px;
-  font-size: 30px;
-  font-weight: 600;
-  text-align: center;
-}
-.contact-box input:focus,
-.contact-box textarea:focus,
-.contact-box select:focus {
-  outline: none;
-  border-color: #6d28d9;
-  box-shadow: 0 0 0 4px rgba(109,40,217,0.12);
-  transform: translateY(-2px);
-}
-.contact-box input:hover,
-.contact-box textarea:hover,
-.contact-box select:hover {
-  border-color: #c4b5fd;
-}
-.contact-box input,
-.contact-box textarea {
-  width: 100%;
-  padding: 16px;
-  margin-bottom: 22px;
-  border-radius: 14px;
-  border: 1px solid #ddd;
-  font-size: 15px;
-  background: #ffffff;
-  box-sizing: border-box;
-}
-.contact-box select {
-  width: 100%;
-  padding: 16px;
-  margin-bottom: 22px;
-  border-radius: 14px;
-  border: 1px solid #ddd;
-  font-size: 15px;
-  background: #ffffff;
-  font-family: inherit;
-  box-sizing: border-box;
-  appearance: none;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
-.contact-box button {
+  .contact-box h2 {
+    margin-bottom: 35px;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .contact-box input,
+  .contact-box textarea {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    background: #ffffff;
+    transition: 0.3s ease;
+    font-family: inherit;
+    box-sizing: border-box;
+  }
+
+  .contact-box textarea { resize: none; }
+
+  .contact-box input:focus,
+  .contact-box textarea:focus {
+    outline: none;
+    border-color: #6d28d9;
+    box-shadow: 0 0 0 4px rgba(109,40,217,0.12);
+    transform: translateY(-2px);
+  }
+
+  .contact-box button {
     width: 100%;
     padding: 18px;
     font-size: 17px;
@@ -351,229 +604,137 @@
     color: #ffffff;
     background: linear-gradient(90deg, #6a11cb, #9c0f5f);
     transition: all 0.4s ease;
-    opacity: 0;
-    animation: fadeButton 0.8s ease forwards;
   }
-.contact-box button:hover {
+
+  .contact-box button:hover {
     transform: translateY(-4px);
     box-shadow: 0 15px 35px rgba(156, 15, 95, 0.35);
     background: linear-gradient(90deg, #7b1fe0, #b3126f);
   }
-.contact-box button:active {
-    transform: translateY(0);
+
+  .contact-lower-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+ 
+  .contact-info {
+    background: linear-gradient(135deg, #f3e8ff, #ffe4e6);
+    padding: 35px 25px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
   }
 
-  @keyframes fadeButton {
-    to { opacity: 1; }
-  }
-.contact-lower-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  margin-top: 30px;
-}
-
-.contact-info {
-  background: linear-gradient(135deg, #f3e8ff, #ffe4e6);
-  padding: 35px 25px;
-  border-radius: 25px;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
-}
-
-.info-item {
-  display: flex;
-  gap: 15px;
-  align-items: flex-start;
-}
-
-.info-item i {
-  font-size: 20px;
-  color: #6d28d9;
-  margin-top: 4px;
-}
-.info-item h4 {
-    margin-bottom: 5px;
-    font-size: 16px;
+  .info-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
   }
 
-  .info-item p {
-    font-size: 14px;
-    color: #666;
-    line-height: 1.6;
-    margin: 0;
+  .info-item i {
+    font-size: 20px;
+    color: #6d28d9;
+    margin-top: 4px;
   }
-  .contact-info .btn-primary {
-    margin-top: 10px;
-    text-align: center;
+
+  .info-item h4 { margin-bottom: 5px; font-size: 16px; }
+  .info-item p { font-size: 14px; color: #666; line-height: 1.6; margin: 0; }
+
+  .btn-primary {
     display: inline-block;
-    padding: 12px 20px;
-    background: #25D366;
+    background: #25d366;
     color: white;
+    padding: 12px 20px;
     border-radius: 50px;
     text-decoration: none;
     font-weight: 600;
-    transition: 0.3s ease;
-  }
-  
-  .contact-info .btn-primary:hover {
-    background: #1ebe57;
-    transform: translateY(-2px);
-  }
-.map iframe {
-  border-radius: 15px;
-  width: 100%;
-  min-height: 300px;
-}
-.contact-box,
-  .contact-info,
-  .map {
-    opacity: 0;
-    transform: translateY(40px);
-    animation: fadeUp 0.8s ease forwards;
-  }
-
-  @keyframes fadeUp {
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  /* ================= MOBILE VIEW ================= */
-  @media (max-width: 768px) {
-    .contact-section {
-      padding: 30px 20px;
-      gap: 30px;
-    }
-    .contact-box {
-      padding: 35px 20px;
-      border-radius: 20px;
-    }
-    .contact-box h2 {
-      font-size: 22px;
-      margin-bottom: 25px;
-    }
-    .contact-box input,
-    .contact-box textarea {
-      padding: 14px;
-      font-size: 14px;
-      margin-bottom: 18px;
-      border-radius: 12px;
-    }
-    .contact-box button {
-      padding: 16px;
-      font-size: 15px;
-    }
-    .contact-lower-grid {
-      grid-template-columns: 1fr;
-      gap: 25px;
-    }
-    .contact-info {
-
-      padding: 25px 18px;
-      border-radius: 20px;
-    }
-    .map iframe {
-      min-height: 220px;
-    }
-  }
-
-
-  /* ================= ULTRA PREMIUM FLOATING CIRCLE ================= */
-  .side-contact {
-    position: fixed;
-    right: 35px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 130px;
-    height: 130px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #6D28D9, #8B1246);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
     text-align: center;
-    color: #fff;
-    font-weight: 600;
-    text-decoration: none;
-    font-size: 14px;
-    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
-    z-index: 999;
-    animation: floatMotion 4s ease-in-out infinite;
-    transition: 0.3s ease;
+    transition: 0.3s;
+  }
+  .btn-primary:hover {
+    background: #1ebc5a;
+    transform: translateY(-3px);
   }
 
-  .side-contact::before {
-    content: "";
-    position: absolute;
-    inset: -12px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #6D28D9, #8B1246);
-    opacity: 0.15;
-    z-index: -1;
-    animation: glowRing 3s ease-in-out infinite;
+  .map iframe {
+    border-radius: 15px;
+    width: 100%;
+    min-height: 100%;
   }
 
-  @keyframes floatMotion {
-    0%, 100% { transform: translateY(-50%) translateY(0px); }
-    50% { transform: translateY(-50%) translateY(-10px); }
-  }
+/* ================= FLOATING BUTTON ================= */
+.side-contact {
+  position: fixed;
+  right: 35px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6D28D9, #8B1246);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 13px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+  z-index: 999;
+  animation: floatMotion 4s ease-in-out infinite;
+  transition: 0.3s ease;
 
-  @keyframes glowRing {
-    0%, 100% { transform: scale(1); opacity: 0.15; }
-    50% { transform: scale(1.15); opacity: 0.25; }
-  }
+  /* ✅ ADDED */
+  cursor: grab;
+  user-select: none;
+}
 
-  .side-contact:hover {
-    box-shadow: 0 30px 90px rgba(109,40,217,0.4);
-    transform: translateY(-50%) scale(1.05);
-  }
+.side-contact::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6D28D9, #8B1246);
+  opacity: 0.15;
+  z-index: -1;
+  animation: glowRing 3s ease-in-out infinite;
+}
 
+/* ✅ NEW CLASS (for dragging state) */
+.side-contact.dragging {
+  cursor: grabbing;
+  animation: none; /* stop floating while dragging */
+}
 
 @keyframes floatMotion {
-    0% { transform: translateY(-50%) translateY(0px); }
-    50% { transform: translateY(-50%) translateY(-8px); }
-    100% { transform: translateY(-50%) translateY(0px); }
-  }
+  0%, 100% { transform: translateY(-50%) translateY(0px); }
+  50% { transform: translateY(-50%) translateY(-10px); }
+}
 
-  @keyframes glowRing {
-    0% { transform: scale(1); opacity: .15; }
-    50% { transform: scale(1.15); opacity: .25; }
-    100% { transform: scale(1); opacity: .15; }
-  }
+@keyframes glowRing {
+  0%, 100% { transform: scale(1); opacity: 0.15; }
+  50% { transform: scale(1.15); opacity: 0.25; }
+}
 
-  .side-contact:active::after {
-    content: "";
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    background: rgba(255,255,255,.3);
-    animation: ripple .6s ease-out;
-  }
-
-  @keyframes ripple {
-    0% { transform: scale(0); opacity: .6; }
-    100% { transform: scale(1.8); opacity: 0; }
-  }
-
-  .side-contact:hover {
-    box-shadow: 0 30px 90px rgba(109,40,217,.4);
-    transform: translateY(-50%) scale(1.05);
-  }
-/* ================= FOOTER STYLES ================= */
+.side-contact:hover {
+  box-shadow: 0 30px 90px rgba(109,40,217,0.4);
+  transform: translateY(-50%) scale(1.05);
+}
+  /* ================= FOOTER ================= */
   .footer {
     background: #0b0b0d;
     padding: 80px 20px 30px;
     color: #9ca3af;
-    font-family: 'Poppins', sans-serif;
   }
 
   .footer-container {
     max-width: 1200px;
     margin: auto;
-    width: 100%;
   }
 
   .footer-grid {
@@ -582,121 +743,77 @@
     gap: 50px;
   }
 
-  .footer h3 {
-    font-size: 22px;
-    color: #ffffff;
-    margin-bottom: 15px;
-    margin-top: 0;
-  }
+  .footer h3 { font-size: 22px; color: #ffffff; margin-bottom: 15px; }
+  .footer h4 { font-size: 16px; color: #ffffff; margin-bottom: 18px; }
+  .footer p { font-size: 14px; line-height: 1.7; }
+  
+  .footer ul { list-style: none; padding: 0; margin: 0; }
+  .footer ul li { margin-bottom: 10px; font-size: 14px; }
+  .footer a { color: #9ca3af; text-decoration: none; transition: 0.3s; }
+  .footer a:hover { color: #ffffff; }
 
-  .footer h4 {
-    font-size: 16px;
-    color: #ffffff;
-    margin-bottom: 18px;
-    margin-top: 0;
-  }
-
-  .footer p {
-    font-size: 14px;
-    line-height: 1.7;
-  }
-
-  .footer a {
-    color: #9ca3af;
-    text-decoration: none;
-    transition: 0.3s ease;
-  }
-
-  .footer a:hover {
-    color: #ffffff;
-  }
-
-  .footer ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-  }
-
-  .footer ul li {
-    margin-bottom: 10px;
-    font-size: 14px;
-  }
-
-  .footer-bottom {
-    margin-top: 60px;
-    padding-top: 20px;
-    border-top: 1px solid #26262b;
-    text-align: center;
-    font-size: 13px;
-    color: #6b7280;
-  }
-
-  .social-links {
-    display: flex;
-    gap: 12px;
-    margin-top: 15px;
-  }
-
+  .social-links { display: flex; gap: 12px; margin-top: 15px; }
   .social-links a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: #1a1a1f;
-    color: #ffffff;
-    font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; border-radius: 50%;
+    background: #1a1a1f; color: #ffffff; font-size: 16px;
     transition: all 0.3s ease;
-    position: relative;
-    overflow: hidden;
   }
-
   .social-links a:hover {
     transform: translateY(-5px) scale(1.1);
-    color: #fff;
     box-shadow: 0 8px 25px rgba(0,0,0,0.25);
   }
-
   .social-links a.facebook:hover { background: #3b5998; }
   .social-links a.instagram:hover { background: #E1306C; }
   .social-links a.linkedin:hover { background: #0077B5; }
-  .social-links a.youtube:hover { background: #FF0000; }
 
-  .social-links a::before {
-    content: "";
-    position: absolute;
-    width: 120%;
-    height: 120%;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 50%;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) scale(0);
-    transition: transform 0.5s ease;
+  .footer-bottom {
+    margin-top: 60px; padding-top: 20px;
+    border-top: 1px solid #26262b; text-align: center;
+    font-size: 13px; color: #6b7280;
   }
 
-  .social-links a:hover::before {
-    transform: translate(-50%, -50%) scale(1);
-  }
-
+  /* ================= MOBILE VIEW RESPONSIVE ================= */
   @media (max-width: 992px) {
-    .footer-grid {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 40px;
-    }
+    .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 768px) {
+    .header { padding: 15px 20px; }
+    .nav { display: none; /* Add JS menu toggle if needed */ }
+    
+    .service-hero h1 { font-size: 34px; }
+    
+    .process-steps { flex-direction: column; align-items: center; gap: 15px; }
+    .step { width: 100%; max-width: 450px; text-align: center; }
+
+    .contact-section { padding: 40px 20px; gap: 30px; }
+    .contact-box { padding: 35px 20px; }
+    .contact-lower-grid { grid-template-columns: 1fr; }
+    .map iframe { min-height: 250px; }
+    
+    .side-contact { display: none; } /* Hide floating button on mobile to save space */
   }
 
   @media (max-width: 600px) {
-    .footer-grid {
-      grid-template-columns: 1fr;
-      gap: 30px;
-      text-align: center;
-    }
-    .social-links {
-      justify-content: center;
-    }
+    .footer-grid { grid-template-columns: 1fr; text-align: center; }
+    .social-links { justify-content: center; }
   }
+
+
+/* ================= GLOBAL FIXES ================= */
+body, html {
+  overflow-x: hidden;
+}
+
+img, iframe, video {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-size: 15px;
+}
 
   /* ================= MOBILE & GENERAL FIXES ================= */
   body, html {
@@ -761,6 +878,53 @@ Lead the skyline with strategic outdoor media that drives visibility and influen
 
 </div>
 </section>
+<!-- ================= SHOWCASE ================= -->
+<section class="showcase-scroll-section">
+  <div class="showcase-header">
+    <h2 class="section-title">Sky-High City Hoardings</h2>
+    <p class="section-subtitle">Lead the skyline with strategic outdoor media that drives visibility and influence. .</p>
+  </div>
+
+  <section class="roller-section">
+
+      <!-- Arrow Buttons -->
+    <button class="roller-btn left" id="prevBtn">&#10094;</button>
+    <button class="roller-btn right" id="nextBtn">&#10095;</button>
+
+
+    <div class="roller-container" id="rollerContainer">
+      <div class="roller-track" id="rollerTrack">
+        <!-- Replace with actual images from your folder -->
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0013.jpg" alt="Event 1"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0014.jpg" alt="Event 2"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0016.jpg" alt="Event 3"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0017.jpg" alt="Event 4"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0018.jpg" alt="Event 5"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0019.jpg" alt="Event 6"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0020.jpg" alt="Event 7"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0021.jpg" alt="Event 8"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0024.jpg" alt="Event 9"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0025 - Copy.jpg" alt="Event 10"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0026 - Copy.jpg" alt="Event 11"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0067 - Copy.jpg" alt="Event 12"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0068.jpg" alt="Event 13"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0069 - Copy.jpg" alt="Event 14"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0070.jpg" alt="Event 15"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0071 - Copy.jpg" alt="Event 16"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0072.jpg" alt="Event 17"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0073.jpg" alt="Event 18"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0074.jpg" alt="Event 19"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0075.jpg" alt="Event 20"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0076.jpg" alt="Event 21"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0077.jpg" alt="Event 22"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0079.jpg" alt="Event 23"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0080.jpg" alt="Event 24"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0081.jpg" alt="Event 25"></div>
+        <div class="roller-item"><img src="images/showcase/event-branding/IMG-20260226-WA0082.jpg" alt="Event 26"></div>
+      </div>
+    </div>
+  </section>
+</section>
 
 <section class="offer-section">
   <h2>Outdoor Media Expertise</h2>
@@ -793,11 +957,6 @@ Lead the skyline with strategic outdoor media that drives visibility and influen
       <p>Front-lit and back-lit options using high-power LED floodlights for 24/7 brand exposure across the city.</p>
     </div>
   </div>
-
-  <div class="future-media">
-    Hoarding Showcase & Prime Site Gallery
-    <br><small>(Visuals of highway junctions and city center locations will appear here)</small>
-  </div>
 </section>
 
 <section class="process-section">
@@ -815,33 +974,32 @@ Lead the skyline with strategic outdoor media that drives visibility and influen
 
 <a href="#contact" class="side-contact">Get In Touch</a>
 
+<!-- ================= CONTACT SECTION ================= -->
 <section id="contact" class="contact-section">
+
   <div class="contact-box">
-    <h2>Book a Prime Location</h2>
+    <h2>Get a Custom Quotation</h2>
     <form>
-     <input type="text" placeholder="Your Name" required>
+      <input type="text" placeholder="Your Name" required>
       <input type="tel" placeholder="Phone Number" required>
       <input type="email" placeholder="Email Address" required>
-      <select>
-          <option>Select Preferred Area</option>
-          <option>Highway Junctions</option>
-          <option>Main Market Areas</option>
-          <option>Railway/Bus Stations</option>
-      </select>
-      <textarea rows="5" placeholder="Mention specific size or location requirements..."></textarea>
-      <button type="submit">Check Site Availability</button>
+      <textarea rows="5" placeholder="Tell us about your event or hoarding requirement..."></textarea>
+      <button type="submit">Submit Request</button>
     </form>
   </div>
 
+  <!-- CONTACT LOWER GRID -->
   <div class="contact-lower-grid">
+
     <div class="contact-info">
       <div class="info-item">
         <i class="fas fa-map-marker-alt"></i>
         <div>
           <h4>Address</h4>
-          <p>OVS Group Pune, Maharashtra, India</p>
+          <p>OVS Group Pune,<br>Pune, Maharashtra, India</p>
         </div>
       </div>
+
       <div class="info-item">
         <i class="fas fa-phone"></i>
         <div>
@@ -849,6 +1007,7 @@ Lead the skyline with strategic outdoor media that drives visibility and influen
           <p>+91 8446243639</p>
         </div>
       </div>
+
       <div class="info-item">
         <i class="fas fa-envelope"></i>
         <div>
@@ -857,94 +1016,274 @@ Lead the skyline with strategic outdoor media that drives visibility and influen
         </div>
       </div>
 
-      <a href="https://wa.me/918446243639" target="_blank" style="background:#25D366; color:white; padding:15px; border-radius:50px; text-align:center; text-decoration:none; font-weight:700;">
+      <a href="https://wa.me/918446243639" target="_blank" class="btn-primary">
         <i class="fab fa-whatsapp"></i> Chat on WhatsApp
       </a>
     </div>
 
     <div class="map">
-      <iframe src="https://www.google.com/maps?q=Pune,Maharashtra&output=embed" loading="lazy"></iframe>
+      <iframe 
+        src="https://www.google.com/maps?q=Pune,Maharashtra&output=embed"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
     </div>
+
   </div>
+
 </section>
 
+
+<!-- ================= FOOTER ================= -->
 <footer class="footer">
   <div class="footer-container">
+
     <div class="footer-grid">
+
       <div class="footer-about">
         <h3>Nexora Media</h3>
-        <p>Professional branding and advertising solutions with innovation and creativity.</p>
+        <p>
+          Delivering professional branding, printing, and advertising solutions 
+          with precision, innovation, and creativity.
+        </p>
       </div>
+
       <div class="footer-links">
         <h4>Services</h4>
         <ul>
-          <li><a href="#">Printing Solutions</a></li>
-          <li><a href="#">LED Advertising</a></li>
-          <li><a href="#">Outdoor Hoardings</a></li>
+          <li><a href="design-print.html">Printing Solutions</a></li>
+          <li><a href="led-advertising.html">LED Screen Advertising</a></li>
+          <li><a href="digital-solutions.html">Digital Solutions</a></li>
+          <li><a href="seo-optimization.html">SEO Optimization</a></li>
         </ul>
       </div>
+
       <div class="footer-links">
         <h4>Quick Links</h4>
         <ul>
-          <li><a href="#">Our Work</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="work.html">Our Work</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
+
       <div class="footer-contact">
         <h4>Contact</h4>
-        <p>+91 8446243639</p>
+        <p>Phone: <a href="tel:+918446243639">+91 8446243639</a></p>
+        <p>Email: <a href="mailto:ovsmedia25@gmail.com">ovsmedia25@gmail.com</a></p>
+
         <div class="social-links">
-          <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="facebook" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/nexoramedia25" class="instagram" target="_blank">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/company/112027444/" class="linkedin" target="_blank">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
         </div>
       </div>
+
     </div>
-    <div class="footer-bottom">© 2026 Nexora Media. All Rights Reserved.</div>
+
+    <div class="footer-bottom">
+      © 2026 Nexora Media | Powered by OVS Group Pune. All Rights Reserved.
+    </div>
+
   </div>
 </footer>
+<script src="js/script.js"></script>
 
 <script>
-const menuToggle = document.getElementById('menu-toggle');
-const nav = document.getElementById('nav');
-menuToggle.addEventListener('click', () => { nav.classList.toggle('active'); });
-</script>
-<script>
-const counters = document.querySelectorAll('.counter');
-const speed = 200; 
+document.addEventListener("DOMContentLoaded", () => {
 
-const animateCounters = () => {
-  counters.forEach(counter => {
-    const updateCount = () => {
-      const target = +counter.getAttribute('data-target');
-      const count = +counter.innerText;
+  /* ================= MENU TOGGLE ================= */
+  const menuToggle = document.getElementById('menu-toggle');
+  const nav = document.getElementById('nav');
 
-      const increment = target / speed;
+  if (menuToggle && nav) {
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  }
 
-      if (count < target) {
-        counter.innerText = Math.ceil(count + increment);
-        setTimeout(updateCount, 15);
-      } else {
-        counter.innerText = target + "+";
+  /* ================= STAT COUNTER ANIMATION ================= */
+  const counters = document.querySelectorAll('.counter');
+  const speed = 200; 
+
+  const animateCounters = () => {
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText.replace('+', ''); // Clean existing text
+
+        const increment = target / speed;
+
+        if (count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(updateCount, 15);
+        } else {
+          counter.innerText = target + "+";
+        }
+      };
+      updateCount();
+    });
+  };
+
+  // Trigger animation when the numbers-bar section becomes visible
+  const statsSection = document.querySelector('.numbers-bar');
+  if (statsSection) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCounters();
+          observer.disconnect(); // Only animate once
+        }
+      });
+    }, { threshold: 0.6 });
+
+    observer.observe(statsSection);
+  }
+
+  /* ================= INFINITE ROLLER (SHOWCASE) ================= */
+  const slider = document.getElementById('rollerContainer');
+  const track = document.getElementById('rollerTrack');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+
+  if (slider && track) {
+    // Clone items for infinite effect
+    track.innerHTML += track.innerHTML;
+
+    let isDraggingSlider = false;
+    let isHovered = false;
+    let startX = 0;
+    let currentX = 0;
+    let targetX = 0;
+
+    const autoSpeed = 0.4;
+    const lerp = 0.07;
+
+    function animate() {
+      if (!isDraggingSlider && !isHovered) {
+        targetX -= autoSpeed;
       }
-    };
 
-    updateCount();
-  });
-};
+      const halfWidth = track.scrollWidth / 2;
 
-// Trigger animation when visible
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      animateCounters();
-      observer.disconnect();
+      if (targetX <= -halfWidth) {
+        targetX += halfWidth;
+        currentX += halfWidth;
+      }
+
+      if (targetX >= 0) {
+        targetX -= halfWidth;
+        currentX -= halfWidth;
+      }
+
+      currentX += (targetX - currentX) * lerp;
+      track.style.transform = `translate3d(${currentX}px, 0, 0)`;
+
+      requestAnimationFrame(animate);
     }
-  });
-}, { threshold: 0.6 });
 
-observer.observe(document.querySelector('.numbers-bar'));
+    animate();
+
+    function dragStart(e) {
+      isDraggingSlider = true;
+      startX = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;
+      slider.style.cursor = "grabbing";
+    }
+
+    function dragMove(e) {
+      if (!isDraggingSlider) return;
+      const x = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;
+      const walk = x - startX;
+      targetX += walk * 0.9;
+      startX = x;
+    }
+
+    function dragEnd() {
+      isDraggingSlider = false;
+      slider.style.cursor = "grab";
+    }
+
+    slider.addEventListener("mousedown", dragStart);
+    window.addEventListener("mousemove", dragMove);
+    window.addEventListener("mouseup", dragEnd);
+
+    slider.addEventListener("touchstart", dragStart, { passive: true });
+    window.addEventListener("touchmove", dragMove, { passive: true });
+    window.addEventListener("touchend", dragEnd);
+
+    slider.addEventListener("mouseenter", () => isHovered = true);
+    slider.addEventListener("mouseleave", () => {
+      isHovered = false;
+      isDraggingSlider = false;
+      slider.style.cursor = "grab";
+    });
+
+    if (prevBtn && nextBtn) {
+      const getMoveAmount = () => {
+        const item = track.children[0];
+        const gap = parseFloat(getComputedStyle(track).gap) || 0;
+        return item.offsetWidth + gap;
+      };
+
+      prevBtn.addEventListener("click", () => { targetX += getMoveAmount(); });
+      nextBtn.addEventListener("click", () => { targetX -= getMoveAmount(); });
+    }
+  }
+
+  /* ================= FLOATING BUTTON DRAG ================= */
+  const button = document.querySelector(".side-contact");
+
+  if (button) {
+    let isDraggingButton = false;
+    let offsetX = 0;
+    let offsetY = 0;
+    let returnTimeout;
+
+    const originalRight = "35px";
+    const originalTop = "50%";
+    const originalTransform = "translateY(-50%)";
+
+    button.addEventListener("mousedown", (e) => {
+      isDraggingButton = true;
+      button.classList.add("dragging");
+      const rect = button.getBoundingClientRect();
+      offsetX = e.clientX - rect.left;
+      offsetY = e.clientY - rect.top;
+      button.style.transition = "none";
+      clearTimeout(returnTimeout);
+    });
+
+    document.addEventListener("mousemove", (e) => {
+      if (!isDraggingButton) return;
+      const x = e.clientX - offsetX;
+      const y = e.clientY - offsetY;
+      button.style.left = x + "px";
+      button.style.top = y + "px";
+      button.style.right = "auto";
+      button.style.transform = "none";
+    });
+
+    document.addEventListener("mouseup", () => {
+      if (!isDraggingButton) return;
+      isDraggingButton = false;
+      button.classList.remove("dragging");
+      button.style.transition = "all 0.4s ease";
+
+      returnTimeout = setTimeout(() => {
+        button.style.transition = "all 0.8s cubic-bezier(0.22, 1, 0.36, 1)";
+        button.style.left = "auto";
+        button.style.right = originalRight;
+        button.style.top = originalTop;
+        button.style.transform = originalTransform;
+      }, 10000);
+    });
+  }
+});
 </script>
-</body>
-</html>

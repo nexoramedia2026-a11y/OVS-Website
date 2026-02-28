@@ -433,85 +433,97 @@ h1, h2, h3, h4, h5, h6 {
     height: 3px;
   }
 }
- /* ================= PROCESS SECTION ================= */
-  .process-section {
-    background: #f1f5f9;
-    padding: 100px 20px;
-  }
+/* ================= PROCESS SECTION ================= */
+.process-section {
+  background: #f1f5f9;
+  padding: 100px 20px;
+  font-family: 'Inter', sans-serif; /* Recommended for clean look */
+}
 
-  .process-inner {
-    max-width: 1000px;
-    margin: auto;
-    text-align: center;
-  }
+.process-inner {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
 
-  .process-inner h2 {
-    font-size: 32px;
-    margin-bottom: 50px;
-    color: #1e293b;
-  }
+.process-inner h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 50px;
+  color: #1e293b;
+  position: relative; 
+  display: inline-block; /* Essential for the underline to center */
+}
 
-  .process-steps {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-  }
+/* THE UNDERLINE */
+.process-inner h2::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6D28D9, #8B1246);
+}
 
-  .step {
-    background: white;
-    padding: 20px 30px;
-    border-radius: 14px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-    font-weight: 600;
-    font-size: 15px;
-    color: #334155;
-    transition: 0.3s ease;
-    border-bottom: 3px solid transparent;
-  }
-  
-  .step:hover {
-    transform: translateY(-5px);
-    border-bottom: 3px solid #6D28D9;
-    box-shadow: 0 15px 35px rgba(109,40,217,0.1);
-  }
+.process-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.step {
+  background: white;
+  padding: 18px 28px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  font-weight: 600;
+  font-size: 15px;
+  color: #334155;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  display: flex;
+  align-items: center;
+  white-space: nowrap; /* Prevents text wrapping inside the bubble */
+}
+
+.step:hover {
+  transform: translateY(-5px);
+  border-bottom: 3px solid #6D28D9;
+  box-shadow: 0 15px 35px rgba(109,40,217,0.12);
+  color: #1e293b;
+}
 
 /* ================= MOBILE VIEW ================= */
 @media (max-width: 768px) {
   .process-section {
-    padding: 60px 15px; /* Reduced padding for smaller screens */
+    padding: 60px 15px;
   }
 
   .process-inner h2 {
-    font-size: 28px;
-    margin-bottom: 30px;
+    font-size: 26px;
+    margin-bottom: 35px;
+  }
+
+  .process-inner h2::after {
+    width: 50px;
+    height: 3px;
   }
 
   .process-steps {
-    flex-direction: column; /* Stack steps vertically */
+    flex-direction: column;
     align-items: center;
-    gap: 15px; /* Tighter gap for mobile flow */
+    gap: 12px;
   }
 
   .step {
-    width: 100%; /* Full width cards */
-    max-width: 450px; /* Prevents cards from getting too wide on tablets */
-    padding: 18px 25px; /* Slightly compact padding */
-    text-align: center;
+    width: 100%;
+    max-width: 320px; /* Clean look on mobile */
+    justify-content: center;
+    white-space: normal; /* Allows wrapping on very small screens */
   }
 }
-  /* ================= FUTURE MEDIA ================= */
-  .future-media {
-    margin-top: 60px;
-    padding: 60px;
-    background: #e5e7eb;
-    border-radius: 16px;
-    text-align: center;
-    color: #64748b;
-    font-weight: 600;
-  }
-
-
   /* ================= CONTACT SECTION ================= */
   .contact-section {
     max-width: 1100px;
@@ -939,7 +951,6 @@ body {
         seamless installation by our expert on-ground technical teams.
       </p>
     </div>
-
   </div>
 </section>
 
@@ -964,17 +975,22 @@ body {
 <!-- ================= CONTACT SECTION ================= -->
 <section id="contact" class="contact-section">
 
-  <div class="contact-box">
-    <h2>Get a Custom Quotation</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="tel" placeholder="Phone Number" required>
-      <input type="email" placeholder="Email Address" required>
-      <textarea rows="5" placeholder="Tell us about your event or hoarding requirement..."></textarea>
-      <button type="submit">Submit Request</button>
-    </form>
-  </div>
+<div class="contact-box">
+  <h2>Brand Your Next Event</h2>
+  <form id="eventForm">
+    <input type="hidden" name="sourcePage" value="Event Branding Page">
 
+    <input type="text" name="fullName" placeholder="Your Name" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    
+    <input type="text" name="eventDate" placeholder="Approx. Event Date (DD/MM/YYYY)">
+    
+    <textarea name="message" rows="5" placeholder="Tell us about your event (Exhibition, Wedding, Corporate, etc.)..."></textarea>
+    
+    <button type="submit">Submit Request</button>
+  </form>
+</div>
   <!-- CONTACT LOWER GRID -->
   <div class="contact-lower-grid">
 

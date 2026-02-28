@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexrora Admin | Login</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body class="login-page">
+    <div class="login-card">
+        <div class="login-header">
+            <img src="../images/logo.png" alt="Nexrora Logo" class="admin-logo">
+            <h2>Admin Access</h2>
+        </div>
+        <form id="loginForm">
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Enter username" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+            </div>
+            <button type="submit" class="login-btn">Secure Login</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Simple logic for now - you can add JWT later
+            if(document.getElementById('username').value === 'admin' && 
+               document.getElementById('password').value === 'nexrora2026') {
+                window.location.href = 'index.html';
+            } else {
+                alert('Invalid Credentials');
+            }
+        });
+    </script>
+</body>
+</html>

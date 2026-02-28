@@ -705,15 +705,21 @@ html {
 
 <section id="contact" class="contact-section">
   <div class="contact-box">
-    <h2>Launch Your E-Commerce Store</h2>
-    <form>
-      <input type="text" placeholder="Full Name" required>
-      <input type="email" placeholder="Email Address" required>
-      <input type="text" placeholder="Business / Brand Name">
-      <textarea rows="4" placeholder="Tell us about your store requirements... (platform, payment gateway, features, etc.)"></textarea>
-      <button type="submit">Submit Enquiry</button>
-    </form>
-  </div>
+  <h2>Launch Your Online Store</h2>
+  <form id="ecommerceForm">
+    <input type="hidden" name="sourcePage" value="E-commerce Solutions Page">
+
+    <input type="text" name="fullName" placeholder="Your Name" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    
+    <input type="text" name="productCount" placeholder="Approx. Number of Products?">
+    
+    <textarea name="message" rows="5" placeholder="Tell us about your products and e-commerce goals..."></textarea>
+    
+    <button type="submit">Submit Request</button>
+  </form>
+</div>
 
 
   <div class="contact-lower-grid">

@@ -630,19 +630,22 @@
 </section>
 
 <a href="#contact" class="side-contact">Start Your <br>Project</a>
-
 <section id="contact" class="contact-section">
   <div class="contact-box">
     <h2>Let's Discuss Your Web Project</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="tel" placeholder="Phone Number" required>
-      <input type="email" placeholder="Email Address" required>
-      <textarea rows="5" placeholder="Tell us about your web development requirements..."></textarea>
+    <form id="webDesignForm">
+      <input type="hidden" name="sourcePage" value="Web Design Page">
+
+      <input type="text" name="fullName" placeholder="Your Name" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      
+      <textarea name="message" rows="5" placeholder="Tell us about your web development requirements..." required></textarea>
+      
       <button type="submit">Submit Request</button>
     </form>
   </div>
-
+</section>
   <div class="contact-lower-grid">
     <div class="contact-info">
       <div class="info-item">

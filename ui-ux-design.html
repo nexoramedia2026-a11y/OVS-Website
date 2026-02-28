@@ -538,15 +538,26 @@
 
 <section id="contact" class="contact-section">
   <div class="contact-box">
-    <h2>Let's Design Something Amazing</h2>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="tel" placeholder="Phone Number" required>
-      <input type="email" placeholder="Email Address" required>
-      <textarea rows="5" placeholder="Tell us about your application, website, or design goals..."></textarea>
-      <button type="submit">Submit Request</button>
-    </form>
-  </div>
+  <h2>Design Your User Experience</h2>
+  <form id="uiuxForm">
+    <input type="hidden" name="sourcePage" value="UI/UX Design Page">
+
+    <input type="text" name="fullName" placeholder="Your Name" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    
+    <select name="projectType">
+      <option value="General">Project Type?</option>
+      <option value="Mobile App">Mobile App Design</option>
+      <option value="Web Dashboard">Web Dashboard/SaaS</option>
+      <option value="Redesign">Existing Product Redesign</option>
+    </select>
+    
+    <textarea name="message" rows="5" placeholder="Tell us about the user experience you want to create..."></textarea>
+    
+    <button type="submit">Submit Request</button>
+  </form>
+</div>
 
   <div class="contact-lower-grid">
     <div class="contact-info">

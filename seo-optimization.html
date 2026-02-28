@@ -740,17 +740,23 @@
 
 <a href="#contact" class="side-contact">Boost Rankings</a>
 
-<section id="contact" class="contact-section">
-  <div class="contact-box">
-    <h2>Unlock Your SEO Potential</h2>
-    <form>
-      <input type="text" placeholder="Full Name" required>
-      <input type="email" placeholder="Email Address" required>
-      <input type="text" placeholder="Website URL">
-      <textarea rows="4" placeholder="Describe your SEO goals"></textarea>
-      <button type="submit">Unlock My Rankings Now</button>
-    </form>
-  </div>
+<div class="contact-box">
+  <h2>Unlock Your SEO Potential</h2>
+  <form id="seoForm">
+    <input type="hidden" name="sourcePage" value="SEO Optimization Page">
+
+    <input type="text" name="fullName" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    
+    <input type="url" name="websiteUrl" placeholder="Your Website URL (https://...)">
+    
+    <textarea name="message" rows="4" placeholder="Describe your SEO goals or ranking requirements..."></textarea>
+    
+    <button type="submit">Unlock My Rankings Now</button>
+  </form>
+</div>
+
 
   <div class="contact-lower-grid">
     <div class="contact-info">
